@@ -37,6 +37,7 @@ export const Frontend_skill = [
   },
   {
 skillName: "Wpf",
+Image: "/logo/wpf.png",
     width: 70, 
     height: 70
   }, 

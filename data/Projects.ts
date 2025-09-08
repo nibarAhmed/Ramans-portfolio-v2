@@ -1,5 +1,20 @@
 export const projectsData = [
   {
+    src: "/project-img/mvp-data-annotation-software.png",
+    title: "Data annotation software",
+    description:
+      "Collaborated with a team to develop a data annotation software MVP with AI prompt generation, feedback interface for model outputs, screenshot monitoring, and task workflows to ensure high-quality human-generated data.",
+    sourceUrl: null,
+    githubUrl:null,
+    youtubeUrl: null,
+    startDate: "2025-05-14",
+      endDate: "2025-06-14",
+    technologyStack:[
+"C#", 
+"Wpf"
+    ],
+  },
+  {
     src: "/project-img/massage.png",
     title: "Massage system",
     description:
