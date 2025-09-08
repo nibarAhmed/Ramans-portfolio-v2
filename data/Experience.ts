@@ -2,11 +2,11 @@ export const ExperienceData = [
   {
     id: "job-3",
     type: "Freelance",
-    date: "Dec 2024 - Present",
-    title: "Freelance Software Developer ",
+    date: "December 2024 - September 2025",
+    title: "Software Developer at outlier AI",
     location: "Remote",
     description:
-      "Freelance developer who focuses on training large language models by reviewing code responses. Focused on enhancing model accuracy and ensuring high-quality output across different large language models.",
+      "Trained large language models by reviewing code responses to enhance model accuracy and ensure high-quality output. Served as a Squad Reviewer, led a team for one month to ensure high-quality output by reviewing tasks and providing feedback until the project concluded.",
   },
   {
     id: "job-2",
