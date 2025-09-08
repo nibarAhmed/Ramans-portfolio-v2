@@ -35,7 +35,11 @@ export const Frontend_skill = [
     width: 80,
     height: 80,
   },
-
+  {
+skillName: "Wpf",
+    width: 70, 
+    height: 70
+  }, 
 ];
 
 
