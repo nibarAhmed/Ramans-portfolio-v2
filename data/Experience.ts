@@ -6,8 +6,18 @@ export const ExperienceData = [
     title: "Software Developer at outlier AI",
     location: "Remote",
     description:
-      "Trained large language models by reviewing code responses to enhance model accuracy and ensure high-quality output. Served as a Squad Reviewer, led a team for one month to ensure high-quality output by reviewing tasks and providing feedback until the project concluded.",
+      "Trained large language models by reviewing code responses to enhance model accuracy and ensure high-quality output. Served as a Squad Reviewer, led a team to ensure high-quality output by reviewing tasks and providing feedback until the project concluded.",
   },
+    {
+    id: "job-4",
+    type: "Self-Employed",
+    date: "May 2025 - July 2025",
+    title: "Co-Founder & Software Developer at Fillin AI",
+    location: "Remote",
+    description:
+      "Co-founded Fillin AI, an early-stage startup focused on human data collection and annotation for AI model training and Reinforcement Learning from Human Feedback (RLHF). Built an MVP of a data annotation platform as a software developer, contributing across product development, requirements design, and client pitching.",
+  },
+
   {
     id: "job-2",
     type: "Contract",
