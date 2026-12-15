@@ -72,6 +72,7 @@ export const CertificationCard = ({
             {backgroundImg && (
               <img
                 src={backgroundImg}
+                alt=""
                 width={380}
                 height={362}
                 className="w-full h-full object-cover"

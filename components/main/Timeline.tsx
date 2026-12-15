@@ -20,7 +20,7 @@ const Timeline = () => {
         {ExperienceData.map((item) => (
           <TimelineElement
             key={item.id}
-            type={item.type as "work" | "education" | undefined}
+            type={item.type}
             id={item.id}
             date={item.date}
             title={item.title}

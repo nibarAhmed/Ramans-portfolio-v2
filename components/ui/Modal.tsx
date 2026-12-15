@@ -19,7 +19,7 @@ const Modal = ({
 
   return (
     <div className="fixed inset-0 bg-black bg-opacity-80 z-50 flex justify-center items-center">
-      <div className="bg-[#1A1A2E] p-8 rounded-lg shadow-2xl border border-[#2A0E61] max-w-4xl w-full space-y-6 overflow-y-auto">
+      <div className="bg-[#1A1A2E] p-8 rounded-lg shadow-2xl border border-[#2A0E61] max-w-4xl w-full max-h-[90vh] space-y-6 overflow-y-auto">
         <div className="flex justify-between items-center">
           <div className="text-sm text-gray-400">
             <span>Start: {startDate}</span> | <span>End: {endDate}</span>

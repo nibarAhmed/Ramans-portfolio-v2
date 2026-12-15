@@ -5,7 +5,7 @@ import { FaBriefcase, FaGraduationCap } from "react-icons/fa";
 
 interface TimelineItemProps {
   id: string;
-  type?: "work" | "education";
+  type: string;
   date: string;
   title: string;
   location: string;
@@ -20,6 +20,7 @@ const TimelineElement = ({
   location,
   description,
 }: TimelineItemProps) => {
+  const isEducation = type === "education";
   return (
     <VerticalTimelineElement
       visible={true}
@@ -32,10 +33,10 @@ const TimelineElement = ({
       }}
       contentArrowStyle={{ borderRight: "7px solid  rgba(33, 150, 243, 0.4)" }}
       iconStyle={{
-        background: type === "work" ? "rgb(33, 150, 243)" : "rgb(233, 30, 99)",
+        background: isEducation ? "rgb(233, 30, 99)" : "rgb(33, 150, 243)",
         color: "#fff",
       }}
-      icon={type === "work" ? <FaBriefcase /> : <FaGraduationCap />}
+      icon={isEducation ? <FaGraduationCap /> : <FaBriefcase />}
     >
       <h3 className="vertical-timeline-element-title">{title}</h3>
       <h4 className="vertical-timeline-element-subtitle">{location}</h4>

@@ -13,10 +13,10 @@ const Footer = () => {
             <p className="text-gray-400">software developer. </p>
           </div>
           <div className="flex justify-center space-x-6">
-            <a href="https://www.linkedin.com/in/nibar-ahmed-4672b3258/" target="_blank" rel="noopener noreferrer" className="text-white text-3xl hover:scale-110 transition-transform">
+            <a href="https://github.com/nibarAhmed" target="_blank" rel="noopener noreferrer" className="text-white text-3xl hover:scale-110 transition-transform">
               <FaGithub />
             </a>
-            <a href="https://github.com/nibarAhmed" target="_blank" rel="noopener noreferrer" className="text-white text-3xl hover:scale-110 transition-transform">
+            <a href="https://www.linkedin.com/in/nibar-ahmed-4672b3258/" target="_blank" rel="noopener noreferrer" className="text-white text-3xl hover:scale-110 transition-transform">
               <FaLinkedinIn />
             </a>
             <a href="mailto:nibarahmed0@gmail.com" className="text-white text-3xl hover:scale-110 transition-transform">
