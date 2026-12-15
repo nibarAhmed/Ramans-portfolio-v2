@@ -48,10 +48,12 @@ const Hero = () => {
             variants={slideInFromLeft(0.5)}
             className="text-lg text-gray-400 my-5 max-w-[600px]"
           >
-            With over three years of development experience and a
-            Bachelor&apos;s in Computer Science specializing in System
-            Development. I specialize in Java, C++, MySQL, android development and more. Passionate about developing software that makes an impact and accessibility, continuously expanding my knowledge to tackle new
-            challenges in software development .
+            I am a software developer who builds with AI agents, and the
+            creator of Agent Speech Check, an open-source tool that lets agents
+            test apps with real screen readers instead of relying on the
+            accessibility tree. I have a Bachelor&apos;s degree in Computer
+            Science, specializing in System Development, with experience across
+            several languages and tech stacks.
           </motion.p>
           <motion.a
             variants={slideInFromRight(0.8)}

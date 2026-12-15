@@ -1,5 +1,17 @@
 export const projectsData = [
   {
+    src: "/project-img/agent-speech-check.png",
+    title: "Agent Speech Check",
+    description:
+      "An open-source tool that lets AI agents test apps with a real screen reader. It connects to NVDA on Windows or Orca on Linux, presses keys, and returns what the screen reader said as text, so agents can check their own accessibility changes instead of relying on the accessibility tree. Works locally, on VMs over SSH, and in CI.",
+    sourceUrl: null,
+    githubUrl: "https://github.com/nibarAhmed/agent-speech-check",
+    youtubeUrl: null,
+    startDate: "2026-10-15",
+    endDate: "Ongoing",
+    technologyStack: ["Python", "NVDA", "Orca", "SSH", "GitHub Actions", "Claude Code plugin"],
+  },
+  {
     src: "/project-img/mvp-data-annotation-software.png",
     title: "Data annotation software",
     description:
