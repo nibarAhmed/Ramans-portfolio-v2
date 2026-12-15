@@ -9,7 +9,7 @@ export const projectsData = [
     youtubeUrl: null,
     startDate: "2026-10-15",
     endDate: "Ongoing",
-    technologyStack: ["Python", "NVDA", "Orca", "SSH", "GitHub Actions", "Claude Code plugin"],
+    technologyStack: ["Python"],
   },
   {
     src: "/project-img/mvp-data-annotation-software.png",
